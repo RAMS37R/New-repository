@@ -1,2 +1,0 @@
-CIBERSEGURIDAD
-Analista de ciberseguridad
